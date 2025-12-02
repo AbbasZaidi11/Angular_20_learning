@@ -1,0 +1,16 @@
+<p>tabs works!</p>
+
+<div class="btn-group">
+    <!-- 🔄 @for loop iterates through tabList array received from parent -->
+    @for (item of tabList; track $index){
+    <button 
+            type="button" 
+            (click)="onTabSelect(item)"
+            class="btn btn-primary"
+        >
+        <!-- 📝 Display current tab name from the loop -->
+        {{item}}
+    </button>
+
+    }
+</div>

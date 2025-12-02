@@ -1,0 +1,14 @@
+<div class = "row" [ngStyle]="{'color':'textColor','font-size':'30px'}">
+  <div class = "col-5" [ngClass]="themeClass">
+    <h3>Hello</h3>
+  </div>
+  <div [class]="'col-3 ' + themeClass">
+    <h3>Hello</h3>
+  </div>
+  <div class="row">
+    <div class="col-3" [ngStyle]="myCss">
+      div 11
+    </div>
+  </div>
+</div>
+

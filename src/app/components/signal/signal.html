@@ -1,0 +1,26 @@
+<h3>{{ title }}</h3>
+
+<!-- reading signals: call them as functions in TS or templates -->
+<p>Angular version: {{ angularVersion() }}</p>
+<p>Course duration: {{ courseDuration() }}</p>
+<button (click)="changeDuration()">Change Duration</button>
+
+<hr/>
+
+<!-- city list -->
+<p>Cities ({{ cityCount() }}):</p>
+<ul>
+  <li *ngFor="let city of cityList(); let i = index">
+    {{ city }}
+    <button (click)="removeCity(i)" aria-label="remove city">remove</button>
+  </li>
+</ul>
+<button (click)="addCity('Nagpur')">Add "Nagpur"</button>
+
+<hr/>
+
+<!-- student object -->
+<p>
+  Student: {{ student().name }} — City: {{ student().city }}
+</p>
+<button (click)="changeCity('Nagpur')">Change Student City to Nagpur</button>

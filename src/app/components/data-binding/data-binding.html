@@ -1,0 +1,42 @@
+<p>data-binding works!</p>
+<p>{{courseName}}</p>
+
+<img [src]="imageUrl" />
+
+<button [disabled]="buttonDisabled">
+  Submit
+</button>
+
+<div class = "row">
+    <div class = "col-3">
+        courseName => {{courseName}}
+        <br>
+        uppercase => {{courseName | uppercase}}
+    </div>
+
+    <div class = "col-3">
+        courseName => {{courseName}}
+        <br>
+        lowercase => {{courseName | lowercase}}
+    </div>
+    <div class = "col-3">
+        courseName => {{courseName}}
+        <br>
+        titlecase => {{courseName | titlecase}}
+    </div>
+</div>
+<hr>
+<div class = "row">
+    <div class = "col-3">
+        rollNoList -=> {{rollNoList}}
+    </div>
+    <div class = "col-3">
+        rollNoList -=> {{rollNoList | slice:0:4}}
+    </div>
+    <div class = "col-3">
+        slice -=> {{courseName | slice:2}}
+    </div>
+    <div class = "col-3">
+        studentObj => {{studentObj | json}}
+    </div>
+</div>
